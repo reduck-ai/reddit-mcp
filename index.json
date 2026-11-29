@@ -16,7 +16,7 @@
 			"address": "@reduck/reddit.com/get_thread",
 			"path": "scripts/reddit.com/get_thread.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/reddit.com/get_thread",
-			"lastmod": "2026-11-03"
+			"lastmod": "2026-11-27"
 		},
 		{
 			"address": "@reduck/reddit.com/post_comment",

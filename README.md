@@ -3,7 +3,9 @@
 A Reddit MCP server that works as you: search Reddit, read full threads with every comment, read a subreddit, and post or reply, from Claude, ChatGPT or Cursor. No API key, no OAuth app, no RSS feed.
 
 - Product: Reduck MCP
-- Updated: 2026-10-05
+- Updated: 2026-11-30
+
+Reduck gives Claude or ChatGPT a Reddit MCP that reads and posts on Reddit as you, with no official API.
 
 ![One integration, every website](https://docs.reduck.ai/overview/one-integration-every-website.png)
 
